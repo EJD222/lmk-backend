@@ -28,6 +28,18 @@ a top pick, where you agree, where you split, and a recommendation to act on.
 
 ---
 
+## Table of contents
+
+- [Overview](#overview)
+- [How it works](#how-it-works)
+- [Tech stack](#tech-stack)
+- [Project structure](#project-structure)
+- [API surface](#api-surface)
+- [Getting started](#getting-started)
+- [Database migrations](#database-migrations)
+- [Contributors](#contributors)
+- [License](#license)
+
 ## Overview
 
 lmk (short for *LetMeKnow*) helps a group go from "where should we eat?" to an
@@ -167,4 +179,3 @@ poetry run alembic revision --autogenerate -m "msg"   # create a new migration
 ## License
 
 Released under the [MIT License](./LICENSE).
-</content>
